@@ -1,4 +1,3 @@
-## Authentication  
 ### Retrieving token
 **URI**: https://icarus-demo.com/api/v1/login  
 **Method**: Post  
