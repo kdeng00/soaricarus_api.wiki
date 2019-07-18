@@ -2,7 +2,7 @@
   
 [API](https://github.com/amazing-username/Icarus/wiki/API)
 * [Version 1.0](https://github.com/amazing-username/Icarus/wiki/Version-1.0-API)
-  - Authentication
+  - [Authentication](https://github.com/amazing-username/Icarus/wiki/Authentication)
   - Song
   - Artist
   - Album
