@@ -1,4 +1,3 @@
-## Song  
 ### Uploading Song  
 **URI**: https://icarus-demo.com/api/v1/song/data  
 **Method**: Post  
