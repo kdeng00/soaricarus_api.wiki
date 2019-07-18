@@ -4,8 +4,8 @@
 * [Version 1.0](https://github.com/amazing-username/Icarus/wiki/Version-1.0-API)
   - [Authentication](https://github.com/amazing-username/Icarus/wiki/Authentication)
   - [Song](https://github.com/amazing-username/Icarus/wiki/Song)
-  - Artist
-  - Album
-  - Genre
-  - Year
-  - Cover art
+  - [Artist](https://github.com/amazing-username/Icarus/wiki/Artist)
+  - [Album](https://github.com/amazing-username/Icarus/wiki/Album)
+  - [Genre](https://github.com/amazing-username/Icarus/wiki/Genre)
+  - [Year](https://github.com/amazing-username/Icarus/wiki/Year)
+  - [Cover art](https://github.com/amazing-username/Icarus/wiki/Cover-art)
