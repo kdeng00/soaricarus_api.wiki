@@ -1,3 +1,3 @@
 [Home](https://github.com/amazing-username/Icarus/wiki)  
 [API](https://github.com/amazing-username/Icarus/wiki/API)  
-*[Version 1.0](https://github.com/amazing-username/Icarus/wiki/Version-1.0-API)
+* [Version 1.0](https://github.com/amazing-username/Icarus/wiki/Version-1.0-API)
