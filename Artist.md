@@ -19,6 +19,21 @@
 **Authorization**: Bearer ``token``  
 **Response body**:  
 ```Json
-{
-}
+[
+    {
+        "id" : 1,
+        "name" : "Soko",
+        "song_count" : 1
+    },
+    {
+        "id" : 2,
+        "name" : "Kendrick Lamar",
+        "song_count" : 1
+    },
+    {
+        "id" : 3,
+        "name" : "Gerald Albright",
+        "song_count" : 1
+    },
+]
 ```
