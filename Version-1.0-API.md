@@ -3,9 +3,9 @@ This page contains API documentation regarding version 1.0 if the API. For the s
 
 ## API Categories
 * Authentication
-* Songs
-* Artists
+* Song
+* Artist
 * Album
-* Genres
+* Genre
 * Year
 * Cover art   
