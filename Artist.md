@@ -34,6 +34,6 @@
         "id" : 3,
         "name" : "Gerald Albright",
         "song_count" : 1
-    },
+    }
 ]
 ```
