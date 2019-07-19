@@ -50,7 +50,7 @@
     "song_path" : "/home/phoenix/software/Icarus/Music/XXXTentacion/Revenge/track05.mp3"
 }
 ```  
-### Retrieve all Song Metadata
+### Retrieve all song metadata
 **URI**: https://icarus-demo.com/api/v1/song  
 **Method**: Get  
 **Content type**: application/json  
