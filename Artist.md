@@ -13,7 +13,7 @@
 ```
   
 ### Retrieving artists
-**URI**: https://icarus-demo.com/api/v1/artist/  
+**URI**: https://icarus-demo.com/api/v1/artist  
 **Method**: Get  
 **Content type**: application/json  
 **Authorization**: Bearer ``token``  
