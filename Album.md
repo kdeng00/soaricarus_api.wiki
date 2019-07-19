@@ -1,4 +1,4 @@
-### Retrieve album metadata
+### Retrieve album
 **URI**: https://icarus-demo.com/api/v1/album/2  
 **Method**: Get  
 **Content type**: application/json  
@@ -13,7 +13,7 @@
 }
 ```  
 
-### Retrieve all album metadata
+### Retrieve all albums
 **URI**: https://icarus-demo.com/api/v1/album/  
 **Method**: Get  
 **Content type**: application/json  
