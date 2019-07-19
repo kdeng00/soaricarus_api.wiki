@@ -33,7 +33,7 @@
     {
         "id" : 3,
         "year" : 1995,
-        "song_count" : 1,
+        "song_count" : 1
     }
 ]
 ```
