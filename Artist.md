@@ -1,4 +1,4 @@
-### Retrieve artist  
+### Retrieve artist metadata   
 **URI**: https://icarus-demo.com/api/v1/artist/2  
 **Method**: Get  
 **Content type**: application/json  
@@ -12,7 +12,7 @@
 }
 ```
   
-### Retrieve artists
+### Retrieve all artist metadata
 **URI**: https://icarus-demo.com/api/v1/artist  
 **Method**: Get  
 **Content type**: application/json  
