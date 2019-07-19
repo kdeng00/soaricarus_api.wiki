@@ -1,4 +1,4 @@
-### Retrieving year  
+### Retrieve year metadata   
 **URI**: https://icarus-demo.com/api/v1/year/2  
 **Method**: Get  
 **Content type**: application/json  
@@ -12,7 +12,7 @@
 }
 ```
   
-### Retrieving all years
+### Retrieve all year metadata
 **URI**: https://icarus-demo.com/api/v1/year  
 **Method**: Get  
 **Content type**: application/json  
