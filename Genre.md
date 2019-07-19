@@ -1,4 +1,4 @@
-### Retrieving genre  
+### Retrieve genre metadata  
 **URI**: https://icarus-demo.com/api/v1/genre/2  
 **Method**: Get  
 **Content type**: application/json  
@@ -12,7 +12,7 @@
 }
 ```
   
-### Retrieving genres
+### Retrieve genre metadata
 **URI**: https://icarus-demo.com/api/v1/genre  
 **Method**: Get  
 **Content type**: application/json  
