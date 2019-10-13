@@ -7,8 +7,7 @@
 ```Json
 {
     "id" : 2,
-    "year" : 2017,
-    "song_count" : 2
+    "year" : 2017
 }
 ```
   
@@ -22,18 +21,15 @@
 [
     {
         "id" : 1,
-        "year" : 2012,
-        "song_count" : 1
+        "year" : 2012
     },
     {
         "id" : 2,
-        "year" : 2017,
-        "song_count" : 2
+        "year" : 2017
     },
     {
         "id" : 3,
-        "year" : 1995,
-        "song_count" : 1
+        "year" : 1995
     }
 ]
 ```
