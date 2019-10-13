@@ -7,8 +7,7 @@
 ```Json
 {
     "id" : 2,
-    "name" : "Kendrick Lamar",
-    "song_count": 1
+    "name" : "Kendrick Lamar"
 }
 ```
   
@@ -22,18 +21,15 @@
 [
     {
         "id" : 1,
-        "name" : "Soko",
-        "song_count" : 1
+        "name" : "Soko"
     },
     {
         "id" : 2,
-        "name" : "Kendrick Lamar",
-        "song_count" : 1
+        "name" : "Kendrick Lamar"
     },
     {
         "id" : 3,
-        "name" : "Gerald Albright",
-        "song_count" : 1
+        "name" : "Gerald Albright"
     }
 ]
 ```
