@@ -43,5 +43,5 @@
 ### Download cover art  
 **URI**: https://icarus-demo.com/api/v1/coverart/download  
 **Method**: Get  
-**Content type**: image/*
+**Content type**: image/*  
 **Authorization**: Bearer ``token``  
