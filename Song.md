@@ -10,6 +10,11 @@
 **Method**: Get  
 **Authorization**: Bearer ``token``  
 
+### Streaming song  
+**URI**: https://icarus-demo.com/api/v1/song/stream/id  
+**Method**: Get  
+**Authorization**: Bearer ``token``  
+
 ### Delete song  
 **URL**: https://icarus-demo.com/api/v1/song/id  
 **Method**: Delete  
