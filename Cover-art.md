@@ -13,7 +13,7 @@
 ### Retrieve all cover art  
 **URI**: https://icarus-demo.com/api/v1/coverart  
 **Method**: Get  
-**Content type**: application/json
+**Content type**: application/json  
 **Authorization**: Bearer ``token``  
 ```Json
 [
